@@ -1,0 +1,276 @@
+1. Python
+|
+|_1.1 Fundamentals of Python
+|     |
+|     |_1.1.1 Data Types & Variables
+|     |       |_1.1.1.1 Define and initialize variables in Python
+|     |       |_1.1.1.2 Apply PEP 8 variable naming conventions
+|     |       |_1.1.1.3 Implement integer data types for numeric values
+|     |       |_1.1.1.4 Implement float data types for decimal numbers
+|     |       |_1.1.1.5 Implement string data types for text
+|     |       |_1.1.1.6 Implement boolean data types for logical values
+|     |       |_1.1.1.7 Inspect data types using type() function
+|     |       |_1.1.1.8 Convert between different data types
+|     |       |_1.1.1.9 Accept and process user input
+|     |
+|     |_1.1.2 Operators
+|     |       |_1.1.2.1 Format output using f-strings
+|     |       |_1.1.2.2 Perform arithmetic operations on numbers
+|     |       |_1.1.2.3 Apply operator precedence in expressions
+|     |       |_1.1.2.4 Use comparison operators to evaluate conditions
+|     |       |_1.1.2.5 Apply logical operators for boolean logic
+|     |
+|     |_1.1.3 Conditional Statements
+|     |       |_1.1.3.1 Write if statements for conditional execution
+|     |       |_1.1.3.2 Write elif statements for multiple conditions
+|     |       |_1.1.3.3 Write else statements for default cases
+|     |       |_1.1.3.4 Write nested conditionals for complex logic
+|     |
+|     |_1.1.4 Loops & Iteration
+|     |       |_1.1.4.1 Write while loops for repeated execution
+|     |       |_1.1.4.2 Control while loops using break statement
+|     |       |_1.1.4.3 Control while loops using continue statement
+|     |       |_1.1.4.4 Write for loops to iterate over sequences
+|     |       |_1.1.4.5 Use range() function for numeric iteration
+|     |       |_1.1.4.6 Control for loops with break and continue
+|     |       |_1.1.4.7 Write nested loops for multi-level iteration
+|     |
+|     |_1.1.5 Functions
+|             |_1.1.5.1 Define reusable functions in Python
+|             |_1.1.5.2 Use function parameters to accept inputs
+|             |_1.1.5.3 Return values from functions using return
+|             |_1.1.5.4 Apply default parameters in function definitions
+|             |_1.1.5.5 Use keyword arguments for flexible function calls
+|             |_1.1.5.6 Understand and apply variable scope rules
+|             |_1.1.5.7 Create lambda functions for simple operations
+|
+|_1.2 Data Structures in Python
+|     |
+|     |_1.2.1 Data Structures - Lists
+|     |       |_1.2.1.1 Create and initialize lists in Python
+|     |       |_1.2.1.2 Access list elements using indexing
+|     |       |_1.2.1.3 Extract list portions using slicing
+|     |       |_1.2.1.4 Modify lists using built-in methods
+|     |       |_1.2.1.5 Iterate through lists using loops
+|     |       |_1.2.1.6 Build lists efficiently with comprehensions
+|     |
+|     |_1.2.2 Data Structures - Tuples
+|     |       |_1.2.2.1 Create and initialize tuples (including single-element tuples)
+|     |       |_1.2.2.2 Access tuple elements using indexing and slicing
+|     |       |_1.2.2.3 Implement tuple packing and unpacking techniques
+|     |       |_1.2.2.4 Verify tuple immutability and handle modification errors
+|     |       |_1.2.2.5 Use tuple methods count() and index()
+|     |
+|     |_1.2.3 Data Structures - Sets
+|     |       |_1.2.3.1 Create and initialize sets for unique values
+|     |       |_1.2.3.2 Add elements to sets using add() and update()
+|     |       |_1.2.3.3 Remove elements using remove() and discard()
+|     |       |_1.2.3.4 Perform set union and intersection operations
+|     |       |_1.2.3.5 Perform set difference and symmetric difference operations
+|     |       |_1.2.3.6 Apply set membership testing for efficiency
+|     |
+|     |_1.2.4 Data Structures - Dictionaries
+|             |_1.2.4.1 Create and initialize dictionaries for key-value pairs
+|             |_1.2.4.2 Access dictionary values using keys and get() method
+|             |_1.2.4.3 Add and modify dictionary entries
+|             |_1.2.4.4 Remove entries using pop(), popitem(), and del
+|             |_1.2.4.5 Check for key existence using the 'in' keyword
+|             |_1.2.4.6 Iterate through dictionary keys, values, and items
+|             |_1.2.4.7 Merge dictionaries using the update() method
+|
+|_1.3 Applied Python
+|     |
+|     |_1.3.1 Error Handling
+|     |       |_1.3.1.1 Handle exceptions using try-except blocks
+|     |       |_1.3.1.2 Use finally blocks for cleanup operations
+|     |       |_1.3.1.3 Raise exceptions to signal errors
+|     |       |_1.3.1.4 Create custom exception classes
+|     |       |_1.3.1.5 Handle multiple exception types gracefully
+|     |       |_1.3.1.6 Debug Python programs effectively
+|     |
+|     |_1.3.2 File Handling
+|     |       |_1.3.2.1 Read text files in Python
+|     |       |_1.3.2.2 Write data to text files
+|     |       |_1.3.2.3 Append data to existing files
+|     |       |_1.3.2.4 Handle file paths across platforms
+|     |       |_1.3.2.5 Work with CSV files for structured data
+|     |       |_1.3.2.6 Read JSON files and parse data
+|     |       |_1.3.2.7 Write data to JSON files
+|     |
+|     |_1.3.3 Modules & Packages
+|     |       |_1.3.3.1 Import and use built-in modules
+|     |       |_1.3.3.2 Install external packages using pip
+|     |       |_1.3.3.3 Create virtual environments for projects
+|     |       |_1.3.3.4 Import and use custom modules
+|     |       |_1.3.3.5 Use the requests library for HTTP operations
+|     |
+|     |_1.3.4 Object-Oriented Programming
+|     |       |_1.3.4.1 Define classes as object blueprints
+|     |       |_1.3.4.2 Create objects from class definitions
+|     |       |_1.3.4.3 Implement __init__ constructor for initialization
+|     |       |_1.3.4.4 Use instance attributes to store object state
+|     |       |_1.3.4.5 Define instance methods for object behavior
+|     |       |_1.3.4.6 Apply inheritance to extend class functionality
+|     |       |_1.3.4.7 Override parent methods in child classes
+|     |       |_1.3.4.8 Use super() to call parent class methods
+|     |       |_1.3.4.9 Implement composition for object relationships
+|     |       |_1.3.4.10 Apply encapsulation to protect data
+|     |
+|     |_1.3.5 Python Advanced Features
+|             |_1.3.5.1 Use list comprehensions for concise list creation
+|             |_1.3.5.2 Use dictionary comprehensions for dict creation
+|             |_1.3.5.3 Create generator functions for memory efficiency
+|             |_1.3.5.4 Understand and implement iterators
+|             |_1.3.5.5 Apply decorators to modify function behavior
+|             |_1.3.5.6 Work with regular expressions for pattern matching
+|             |_1.3.5.7 Use context managers for resource management
+|             |_1.3.5.8 Apply type hints for code clarity
+|             |_1.3.5.9 Write unit tests using pytest framework
+|             |_1.3.5.10 Work with datetime module for time operations
+|
+|_1.4 NumPy Fundamentals
+|     |
+|     |_1.4.1 Array Creation & Basics
+|     |       |_1.4.1.1 Install NumPy and Create Arrays
+|     |       |_1.4.1.2 Understand Array Attributes (shape, dtype, ndim)
+|     |       |_1.4.1.3 Create Arrays with arange, linspace, zeros, ones
+|     |       |_1.4.1.4 Create Random Arrays
+|     |       |_1.4.1.5 Create Identity and Diagonal Matrices
+|     |       |_1.4.1.6 Copy vs View Arrays
+|     |
+|     |_1.4.2 Array Indexing & Slicing
+|     |       |_1.4.2.1 Index and Slice 1D Arrays
+|     |       |_1.4.2.2 Index and Slice Multi-Dimensional Arrays
+|     |       |_1.4.2.3 Use Boolean Indexing
+|     |       |_1.4.2.4 Use Fancy Indexing
+|     |
+|     |_1.4.3 Array Operations & Manipulation
+|             |_1.4.3.1 Perform Element-wise Operations
+|             |_1.4.3.2 Use Universal Functions (ufuncs)
+|             |_1.4.3.3 Apply Broadcasting Rules
+|             |_1.4.3.4 Reshape, Transpose, and Flatten Arrays
+|             |_1.4.3.5 Stack, Split, and Concatenate Arrays
+|             |_1.4.3.6 Calculate Statistics and Aggregations
+|             |_1.4.3.7 Perform Linear Algebra Operations
+|             |_1.4.3.8 Save and Load Arrays
+|
+|_1.5 Pandas for Data Analysis
+|     |
+|     |_1.5.1 Series & DataFrames
+|     |       |_1.5.1.1 Install Pandas and Create Series
+|     |       |_1.5.1.2 Create Series from Different Data Structures
+|     |       |_1.5.1.3 Access Series Elements by Index
+|     |       |_1.5.1.4 Perform Vectorized Operations on Series
+|     |       |_1.5.1.5 Create DataFrame from Dictionary
+|     |       |_1.5.1.6 Create DataFrame from Lists and Arrays
+|     |       |_1.5.1.7 Create DataFrame from CSV Files
+|     |       |_1.5.1.8 Understand DataFrame Structure (index, columns, values)
+|     |       |_1.5.1.9 Select Columns from DataFrame
+|     |       |_1.5.1.10 Select Rows using loc
+|     |       |_1.5.1.11 Select Rows using iloc
+|     |       |_1.5.1.12 Filter DataFrame using Boolean Conditions
+|     |
+|     |_1.5.2 Data Selection & Filtering
+|     |       |_1.5.2.1 Filter with Multiple Conditions
+|     |       |_1.5.2.2 Add New Columns to DataFrame
+|     |       |_1.5.2.3 Delete Columns and Rows
+|     |       |_1.5.2.4 Rename Columns and Index
+|     |       |_1.5.2.5 Group Data with groupby
+|     |
+|     |_1.5.3 Data Cleaning
+|     |       |_1.5.3.1 Handle Missing Data with isna and notna
+|     |       |_1.5.3.2 Fill Missing Values with fillna
+|     |       |_1.5.3.3 Drop Missing Values with dropna
+|     |       |_1.5.3.4 Sort DataFrame by Values
+|     |       |_1.5.3.5 Sort DataFrame by Index
+|     |
+|     |_1.5.4 Statistical Operations
+|     |       |_1.5.4.1 Get Summary Statistics with describe
+|     |       |_1.5.4.2 Calculate Mean, Median, Mode
+|     |       |_1.5.4.3 Calculate Sum, Min, Max
+|     |       |_1.5.4.4 Calculate Standard Deviation and Variance
+|     |       |_1.5.4.5 Count Values and Unique Values
+|     |       |_1.5.4.6 Use value_counts for Frequency Analysis
+|     |
+|     |_1.5.5 Data Transformation
+|     |       |_1.5.5.1 Apply Aggregation Functions to Groups
+|     |       |_1.5.5.2 Use Multiple Aggregations with agg
+|     |       |_1.5.5.3 Apply Custom Functions with apply
+|     |       |_1.5.5.4 Apply Functions to Columns and Rows
+|     |       |_1.5.5.5 Transform Data with map
+|     |       |_1.5.5.6 Replace Values in DataFrame
+|     |       |_1.5.5.7 Change Data Types with astype
+|     |       |_1.5.5.8 Work with String Methods
+|     |       |_1.5.5.9 Parse and Format Dates
+|     |
+|     |_1.5.6 Time Series Operations
+|     |       |_1.5.6.1 Extract Date Components (year, month, day)
+|     |       |_1.5.6.2 Perform Date Arithmetic
+|     |       |_1.5.6.3 Resample Time Series Data
+|     |
+|     |_1.5.7 Merging & Joining
+|     |       |_1.5.7.1 Merge DataFrames with merge
+|     |       |_1.5.7.2 Join DataFrames with join
+|     |       |_1.5.7.3 Concatenate DataFrames
+|     |       |_1.5.7.4 Append Rows to DataFrame
+|     |
+|     |_1.5.8 Data Import/Export
+|     |       |_1.5.8.1 Export DataFrame to CSV
+|     |       |_1.5.8.2 Export DataFrame to Excel
+|     |       |_1.5.8.3 Export DataFrame to JSON
+|     |       |_1.5.8.4 Read Data from Excel Files
+|     |       |_1.5.8.5 Read Data from JSON Files
+|     |
+|     |_1.5.9 Advanced Pandas Techniques
+|             |_1.5.9.1 Pivot Tables with pivot_table
+|             |_1.5.9.2 Cross-Tabulation with crosstab
+|             |_1.5.9.3 Reshape Data with melt
+|             |_1.5.9.4 Stack and Unstack Data
+|             |_1.5.9.5 Work with MultiIndex DataFrames
+|             |_1.5.9.6 Window Functions (rolling, expanding)
+|             |_1.5.9.7 Handle Categorical Data
+|             |_1.5.9.8 Optimize DataFrame Memory Usage
+|             |_1.5.9.9 Work with Large Datasets (chunking)
+|             |_1.5.9.10 Use Query Method for Complex Filtering
+|             |_1.5.9.11 Create Custom Aggregation Functions
+|
+|_1.6 Data Visualization
+|     |
+|     |_1.6.1 Matplotlib Fundamentals
+|     |       |_1.6.1.1 Install and Setup Matplotlib
+|     |       |_1.6.1.2 Create Line Plots
+|     |       |_1.6.1.3 Create Bar Charts
+|     |       |_1.6.1.4 Create Horizontal Bar Charts
+|     |       |_1.6.1.5 Create Histograms
+|     |       |_1.6.1.6 Create Scatter Plots
+|     |       |_1.6.1.7 Create Pie Charts
+|     |       |_1.6.1.8 Customize Plot Styles (colors, markers, lines)
+|     |       |_1.6.1.9 Add Labels, Titles, and Legends
+|     |       |_1.6.1.10 Create Subplots
+|     |       |_1.6.1.11 Save Figures to Files
+|     |
+|     |_1.6.2 Seaborn & Advanced Visualization
+|             |_1.6.2.1 Create Box Plots
+|             |_1.6.2.2 Install and Use Seaborn
+|             |_1.6.2.3 Create Heatmaps with Seaborn
+|             |_1.6.2.4 Create Pair Plots for Multivariate Analysis
+|
+|_1.7 Statistical Analysis
+      |
+      |_1.7.1 Correlation & Regression Analysis
+      |       |_1.7.1.1 Calculate Correlation Coefficients
+      |       |_1.7.1.2 Create Correlation Matrices
+      |       |_1.7.1.3 Perform Simple Linear Regression
+      |       |_1.7.1.4 Calculate Covariance
+      |
+      |_1.7.2 Outlier Detection & Data Scaling
+      |       |_1.7.2.1 Detect Outliers using IQR Method
+      |       |_1.7.2.2 Detect Outliers using Z-Score
+      |       |_1.7.2.3 Normalize Data (Min-Max Scaling)
+      |       |_1.7.2.4 Standardize Data (Z-Score Normalization)
+      |
+      |_1.7.3 Hypothesis Testing & Distributions
+              |_1.7.3.1 Perform Hypothesis Testing (t-test)
+              |_1.7.3.2 Calculate Percentiles and Quantiles
+              |_1.7.3.3 Create Frequency Distributions
+              |_1.7.3.4 Analyze Data Distributions
